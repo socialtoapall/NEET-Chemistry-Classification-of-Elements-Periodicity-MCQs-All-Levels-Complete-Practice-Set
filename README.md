@@ -1,0 +1,2 @@
+# NEET-Chemistry-Classification-of-Elements-Periodicity-MCQs-All-Levels-Complete-Practice-Set
+Practice the complete MCQ set on Classification of Elements &amp; Periodicity in Properties for NEET, including easy, medium, and hard questions. Revise key concepts like atomic radius, ionization energy, electron affinity, electronegativity, periodic trends, and group-period behavior to strengthen conceptual clarity and exam accuracy. 
